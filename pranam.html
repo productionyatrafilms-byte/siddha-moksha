@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pranam</title>
+    <link rel="stylesheet" href="./assets/plugins/swiper/swiper-bundle.min.css">
+    <link rel="stylesheet" href="./assets/css/style.css">
+    <link rel="stylesheet" href="./assets/css/components.css">
+    <link rel="stylesheet" href="./assets/css/pranam.css">
+</head>
+
+<body id="body" data-load-sound="pranam">
+
+    <img class="page-bg" src="./assets/images/background.png" alt="">
+
+    <div class="main-container">
+        <div class="stage">
+            <img class="stage-spacer" src="./assets/images/stage-spacer.png" alt="">
+            <div id="langSelect">
+                <div id="language">
+                    <label><input type="radio" onclick="val('English')" name="lang" id="en" value="English">
+                        <span>E</span>
+                    </label>
+                    <label><input type="radio" onclick="val('Hindi')" name="lang" id="hi" value="Hindi">
+                        <span>H</span>
+                    </label>
+                    <label><input type="radio" onclick="val('Gujrati')" name="lang" id="gu" value="Gujrati">
+                        <span>G</span>
+                    </label>
+                </div>
+            </div>
+            <img class="stage-bg" src="./assets/images/sidha-bg.png" alt="">
+            <a class="pranam-back" href="mokshchar.html"><img class="pranam-back-img" src="./assets/images/arrow-back.png" alt="Back"></a>
+            <div class="pranam-card"><img class="pranam-card-img" src="./assets/images/pranam-image.png" alt=""></div>
+            <div class="pranam-disc"></div>
+            <div class="pranam-ring"></div>
+            <div class="pranam-video"><video class="pranam-video-clip" src="./assets/videos/pranam.mp4" preload="auto" autoplay muted loop playsinline></video></div>
+            <h1 class="pranam-title"><span data-t="pranam.title"></span></h1>
+            <a class="pranam-home" href="index.html"><img class="pranam-home-img" src="./assets/images/home-btn-1.png" alt="Home"><span class="pranam-home-label" data-t="pranam.home"></span></a>
+        </div>
+    </div>
+
+    <script src="./assets/plugins/swiper/swiper-bundle.min.js"></script>
+    <script src="./assets/js/data.js"></script>
+    <script src="./assets/js/jquery-3.7.1.js"></script>
+    <script src="./assets/js/custom.js"></script>
+    <script src="./assets/js/sound.js"></script>
+</body>
+
+</html>

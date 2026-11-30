@@ -1,0 +1,53 @@
+.moksh-card {
+    padding: 3.5729vw 0 4.5469vw;
+}
+
+.moksh-card .sidha-card-heading {
+    margin-bottom: 0.2604vw;
+}
+
+.moksh-text-swiper {
+    width: 94.8851%;
+    margin: 0 auto;
+    overflow: hidden;
+}
+
+.moksh-slide {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height: auto;
+}
+
+.moksh-line {
+    display: block;
+    font-family: "Baloo 2", sans-serif;
+    font-size: 2.5vw;
+    line-height: 3.6458vw;
+    white-space: nowrap;
+    color: #755b8a;
+    text-align: center;
+}
+
+.moksh-prev {
+    left: 17.3385%;
+    top: 51.2778%;
+    animation: sidhaFromBottom 1.1s cubic-bezier(0.2, 0.8, 0.2, 1) 0.3s both;
+}
+
+.moksh-next {
+    left: 76.9219%;
+    top: 51.2778%;
+    animation: sidhaFromBottom 1.1s cubic-bezier(0.2, 0.8, 0.2, 1) 0.3s both;
+}
+
+.moksh-enter {
+    width: 39.3229%;
+    left: 29.2344%;
+    top: 82.5648%;
+    font-size: 2.5vw;
+    line-height: 4.1146vw;
+    text-shadow: 0 0.1042vw 0.1042vw rgba(0, 0, 0, 0.25);
+    animation: sidhaFromBottom 1.1s cubic-bezier(0.2, 0.8, 0.2, 1) 0.3s both;
+}
+

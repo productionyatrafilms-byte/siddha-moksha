@@ -1,0 +1,103 @@
+.mokshchar-title {
+    left: 27.1823%;
+    top: 5.3148%;
+    width: 45.6406%;
+    animation: sidhaFromTop 1s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+
+.mokshchar-title .detail-title-main {
+    font-size: 4.1667vw;
+    line-height: 6.8229vw;
+}
+
+.mokshchar-frame {
+    animation: sidhaFromBottom 1.1s cubic-bezier(0.2, 0.8, 0.2, 1) 0.15s both;
+}
+
+.mokshchar-caption {
+    left: 14.2865%;
+    width: 70.6771%;
+    animation: sidhaFromBottom 1.1s cubic-bezier(0.2, 0.8, 0.2, 1) 0.3s both;
+}
+
+.mokshchar-arrow {
+    animation: qualitiesFade 0.8s ease 1s backwards;
+}
+
+
+.mokshchar-caption .detail-caption-text {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-height: 6.6667vw;
+    padding: 0 3vw;
+    font-size: 2.0833vw;
+    line-height: 2.6042vw;
+    white-space: normal;
+}
+
+.mokshchar-caption .detail-caption-line {
+    display: block;
+}
+
+.pranam-arrow {
+    position: absolute;
+    left: 87.5%;
+    top: 79.5%;
+    width: 10.4167%;
+    line-height: 0;
+    display: block;
+    text-decoration: none;
+    z-index: 6;
+    opacity: 0;
+    pointer-events: none;
+    transform: translateX(-1.5vw);
+    transition: opacity 0.5s ease, transform 0.5s ease;
+}
+
+.pranam-arrow.is-visible {
+    opacity: 1;
+    pointer-events: auto;
+    transform: translateX(0);
+    animation: pranamArrowNudge 1.4s ease-in-out 0.6s infinite;
+}
+
+.pranam-arrow:hover {
+    filter: brightness(1.1);
+}
+
+.pranam-arrow-img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.pranam-arrow-text {
+    position: absolute;
+    left: 46%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    font-family: "Abril Fatface", serif;
+    font-size: 1.5vw;
+    line-height: 1.5vw;
+    color: #fff;
+    white-space: nowrap;
+    pointer-events: none;
+}
+
+.pranam-arrow-text .hindi,
+.pranam-arrow-text .gujrati {
+    font-size: 1.3vw;
+    font-weight: 700;
+}
+
+@keyframes pranamArrowNudge {
+    0%,
+    100% {
+        transform: translateX(0);
+    }
+
+    50% {
+        transform: translateX(0.6vw);
+    }
+}

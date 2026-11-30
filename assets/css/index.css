@@ -1,0 +1,176 @@
+.home-title {
+    left: 18.2812%;
+    top: 4.2593%;
+    width: 62.0312%;
+    font-size: 7.8125vw;
+    line-height: 9.0104vw;
+    z-index: 4;
+    transition: transform 1.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.home-buddha {
+    position: absolute;
+    height: auto;
+    display: block;
+    z-index: 2;
+    transition: transform 1.4s cubic-bezier(0.4, 0, 0.2, 1), opacity 1.4s ease;
+}
+
+.home-buddha-center {
+    position: absolute;
+    left: 41.7417%;
+    top: 35.3833%;
+    width: 16.3219%;
+}
+
+.home-buddha-r1 {
+    position: absolute;
+    left: 58.1609%;
+    top: 35.6759%;
+    width: 13.9344%;
+}
+
+.home-buddha-r2 {
+    position: absolute;
+    left: 71.0693%;
+    top: 38.4417%;
+    width: 10.2583%;
+}
+
+.home-buddha-r3 {
+    position: absolute;
+    left: 80.5276%;
+    top: 39.1065%;
+    width: 7.5276%;
+}
+
+.home-buddha-r4 {
+    position: absolute;
+    left: 87.6036%;
+    top: 39.8102%;
+    width: 4.7198%;
+}
+
+.home-buddha-l1 {
+    position: absolute;
+    left: 27.7271%;
+    top: 35.7963%;
+    width: 13.9349%;
+}
+
+.home-buddha-l2 {
+    position: absolute;
+    left: 18.4953%;
+    top: 38.5602%;
+    width: 10.2594%;
+}
+
+.home-buddha-l3 {
+    position: absolute;
+    left: 11.7651%;
+    top: 39.2241%;
+    width: 7.5307%;
+}
+
+.home-buddha-l4 {
+    position: absolute;
+    left: 7.5005%;
+    top: 39.9278%;
+    width: 4.7188%;
+}
+
+.home-buddha-center {
+    z-index: 3;
+}
+
+.is-intro .home-buddha-r1 {
+    transform: translate(-15.2188vw, 7.6927vw);
+}
+
+.is-intro .home-buddha-r2 {
+    transform: translate(-26.2865vw, 8.4062vw);
+}
+
+.is-intro .home-buddha-r3 {
+    transform: translate(-34.3802vw, 9.7188vw);
+}
+
+.is-intro .home-buddha-r4 {
+    transform: translate(-40.0521vw, 11.0573vw);
+}
+
+.is-intro .home-buddha-l1 {
+    transform: translate(15.2188vw, 7.625vw);
+}
+
+.is-intro .home-buddha-l2 {
+    transform: translate(26.2865vw, 8.3385vw);
+}
+
+.is-intro .home-buddha-l3 {
+    transform: translate(34.3802vw, 9.651vw);
+}
+
+.is-intro .home-buddha-l4 {
+    transform: translate(40.0521vw, 10.9896vw);
+}
+
+.is-intro .home-title {
+    transform: translateY(-12.3438vw);
+}
+
+.home-enter {
+    width: 14.0104%;
+    font-size: 2.5vw;
+    line-height: 4.1146vw;
+    top: 86%;
+    z-index: 4;
+    transition: transform 1.2s cubic-bezier(0.4, 0, 0.2, 1), opacity 1.2s ease;
+}
+
+.home-enter-siddha {
+    left: 34.4896%;
+}
+
+.home-enter-moksh {
+    left: 51.0417%;
+}
+
+.is-intro .home-enter {
+    transform: translateY(7.8125vw);
+    opacity: 0;
+}
+
+.is-intro .home-buddha {
+    opacity: 0;
+}
+
+.is-intro .home-buddha-center {
+    opacity: 1;
+    cursor: pointer;
+}
+
+.home-buddha-center {
+    cursor: pointer;
+}
+
+.is-intro .home-title,
+.is-intro .home-enter {
+    pointer-events: none;
+}
+
+.home-moon {
+    position: absolute;
+    left: 2.9688%;
+    top: 41.6667%;
+    width: 93.9063%;
+    height: auto;
+    display: block;
+    z-index: 1;
+    transition: transform 1.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.is-intro .home-moon,
+.is-intro .home-buddha-center {
+    transform: translateY(6.4063vw);
+}

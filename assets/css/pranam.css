@@ -1,0 +1,154 @@
+:root {
+    --pranam-ring: #6e95ff;
+    --pranam-white: #ffffff;
+}
+
+.pranam-back {
+    position: absolute;
+    left: 3.3438%;
+    top: 5.3426%;
+    width: 3.5417%;
+    line-height: 0;
+    z-index: 5;
+    display: block;
+    transition: transform 0.2s ease;
+}
+
+.pranam-back:hover {
+    transform: scale(1.1);
+}
+
+.pranam-back-img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.pranam-card {
+    position: absolute;
+    left: 31.268%;
+    top: 14.4898%;
+    width: 38.339%;
+    line-height: 0;
+    z-index: 2;
+}
+
+.pranam-card-img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.pranam-disc,
+.pranam-ring {
+    position: absolute;
+    left: 35.474%;
+    top: 21.9657%;
+    width: 29.573%;
+    aspect-ratio: 1;
+    border-radius: 50%;
+}
+
+.pranam-disc {
+    background: var(--pranam-white);
+    box-shadow: inset 0 0.221vw 1.395vw rgba(0, 0, 0, 0.25);
+    z-index: 3;
+}
+
+.pranam-ring {
+    border: 0.7523vw solid var(--pranam-ring);
+    box-shadow: 0 0 0 0.104vw var(--pranam-ring), 0 0.208vw 0.104vw 0.104vw rgba(0, 0, 0, 0.25);
+    pointer-events: none;
+    z-index: 4;
+}
+
+.pranam-video {
+    position: absolute;
+    left: 39.036%;
+    top: 25.9259%;
+    width: 22.448%;
+    aspect-ratio: 415 / 464;
+    overflow: hidden;
+    border-radius: 7.526vw;
+    background: var(--pranam-white);
+    line-height: 0;
+    z-index: 5;
+}
+
+.pranam-video-clip {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    mask-image:
+        linear-gradient(to bottom, transparent 0%, rgba(0, 0, 0, 0.8) 2%, rgba(0, 0, 0, 0.95) 4%, #000 6%, #000 90%, rgba(0, 0, 0, 0.95) 96%, rgba(0, 0, 0, 0.8) 98%, transparent 100%),
+        linear-gradient(to right, transparent 0%, rgba(0, 0, 0, 0.8) 2%, rgba(0, 0, 0, 0.95) 4%, #000 6%, #000 90%, rgba(0, 0, 0, 0.95) 96%, rgba(0, 0, 0, 0.8) 98%, transparent 100%);
+    mask-composite: intersect;
+    -webkit-mask-composite: source-in;
+}
+
+.pranam-title {
+    position: absolute;
+    left: 50.26%;
+    top: 18.1481%;
+    transform: translate(-50%, -50%);
+    margin: 0;
+    font-family: "Abril Fatface", serif;
+    font-size: 4vw;
+    line-height: 6vw;
+    font-weight: 400;
+    color: var(--pranam-white);
+    text-shadow: 0 0.2083vw 0.2083vw rgba(34, 0, 73, 0.55);
+    white-space: nowrap;
+    text-align: center;
+    z-index: 6;
+}
+
+.pranam-title .hindi,
+.pranam-title .gujrati {
+    font-size: 3.2vw;
+    font-weight: 700;
+}
+
+.pranam-home {
+    position: absolute;
+    left: 41.273%;
+    top: 75.8787%;
+    width: 18.638%;
+    line-height: 0;
+    display: block;
+    text-decoration: none;
+    z-index: 6;
+    transition: transform 0.2s ease;
+}
+
+.pranam-home:hover {
+    transform: scale(1.1);
+}
+
+.pranam-home-img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.pranam-home-label {
+    position: absolute;
+    left: 60%;
+    top: 52.4%;
+    transform: translate(-50%, -50%);
+    font-family: "Abril Fatface", serif;
+    font-size: 3.099vw;
+    line-height: 3.099vw;
+    color: var(--pranam-white);
+    white-space: nowrap;
+    text-align: center;
+    text-shadow: 0 0.1562vw 0.1146vw rgba(34, 0, 73, 0.55);
+}
+
+.pranam-home-label .hindi,
+.pranam-home-label .gujrati {
+    font-weight: 700;
+}
