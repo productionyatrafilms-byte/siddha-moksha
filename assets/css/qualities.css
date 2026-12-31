@@ -395,3 +395,18 @@
 .detail-caption-line {
     display: block;
 }
+
+/* Shows on a point's last slide and opens the next point. The pill look comes from .enter-btn. */
+.next-point {
+    left: 76%;
+    top: 46.8%;
+    padding: 0 1.5625vw;
+    font-size: 1.6667vw;
+    line-height: 2.8vw;
+    z-index: 6;
+    visibility: hidden;
+}
+
+.next-point.is-visible {
+    visibility: visible;
+}

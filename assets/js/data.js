@@ -140,8 +140,8 @@ var SITE_DATA = {
     },
     kshayikCharitaSub: {
       en: "(Highest Charitra)",
-      hi: "(उत्कृष्ट चरित्र)",
-      gj: "(उत्कृष्ट ચરિત્ર)",
+      hi: "(उत्कृष्ट चारित्र)",
+      gj: "(ઉત્કૃષ્ટ ચારિત્ર)",
     },
     kshayikCharitaCaption1: {
       en: "To stay in our pure soul forever",

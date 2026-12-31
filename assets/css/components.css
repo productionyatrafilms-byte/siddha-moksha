@@ -149,7 +149,7 @@ body {
     pointer-events: none;
 }
 
-.arrow-prev.swiper-button-disabled {
+.arrow-btn.swiper-button-disabled {
     visibility: hidden;
 }
 

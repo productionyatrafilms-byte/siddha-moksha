@@ -34,6 +34,10 @@ $('.cards-swiper').addClass('is-ready');
 
 var detailSwipers = {};
 
+function showNextPoint(view, sw) {
+    view.find('.next-point').toggleClass('is-visible', sw.isEnd);
+}
+
 function initDetail(key) {
     var view = $('[data-detail-view="' + key + '"]');
     if (!detailSwipers[key]) {
@@ -44,6 +48,7 @@ function initDetail(key) {
             on: {
                 slideChange: function (sw) {
                     playSlideVideo(sw.el, sw.activeIndex);
+                    showNextPoint(view, sw);
                     view.find('.detail-caption-text').each(function (i) {
                         $(this).toggleClass('is-active', i === sw.activeIndex).toggleClass('is-past', i < sw.activeIndex);
                     });
@@ -68,6 +73,8 @@ $('.quality-card[data-detail]').on('click', function () {
     $('.view-detail').hide();
     stage.addClass('is-morphing');
     var view = initDetail($(this).data('detail')).show();
+    detailSwipers[$(this).data('detail')].update();
+    showNextPoint(view, detailSwipers[$(this).data('detail')]);
     var frame = view.find('.detail-frame')[0];
     var end = frame.getBoundingClientRect();
     var dx = (cardRect.left - end.left) / end.width * 100;
@@ -84,6 +91,20 @@ $('.quality-card[data-detail]').on('click', function () {
         stage.removeClass('is-morphing is-morph-go').addClass('is-detail');
         morphing = false;
     }, 700);
+});
+
+// The Next Point button goes straight to the following point, from its first slide.
+$('.next-point').on('click', function () {
+    var key = Number($(this).closest('.view-detail').data('detail-view')) + 1;
+    $('.detail-swiper').each(function () {
+        playSlideVideo(this, -1);
+    });
+    $('.view-detail').hide();
+    var view = $('[data-detail-view="' + key + '"]').show();
+    initDetail(key);
+    detailSwipers[key].slideTo(0, 0);
+    playSlideVideo(view.find('.detail-swiper')[0], 0);
+    showNextPoint(view, detailSwipers[key]);
 });
 
 $('.detail-back').on('click', function () {
