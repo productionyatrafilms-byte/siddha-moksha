@@ -79,7 +79,7 @@
         }
 
         /* slide arrows */
-        if (closest(t, '.arrow-btn, .next-point')) {
+        if (closest(t, '.arrow-btn, .next-point:not(.next-section)')) {
             play('swiper');
             return;
         }

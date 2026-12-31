@@ -410,3 +410,14 @@
 .next-point.is-visible {
     visibility: visible;
 }
+
+/* After the last quality: a longer name, so the pill wraps. */
+.next-section {
+    top: 43%;
+    width: 19%;
+    padding: 0.4167vw 1.0417vw;
+    font-size: 1.25vw;
+    line-height: 1.8vw;
+    white-space: normal;
+    border-radius: 2.6042vw;
+}

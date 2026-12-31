@@ -94,7 +94,7 @@ $('.quality-card[data-detail]').on('click', function () {
 });
 
 // The Next Point button goes straight to the following point, from its first slide.
-$('.next-point').on('click', function () {
+$('.next-point:not(.next-section)').on('click', function () {
     var key = Number($(this).closest('.view-detail').data('detail-view')) + 1;
     $('.detail-swiper').each(function () {
         playSlideVideo(this, -1);
