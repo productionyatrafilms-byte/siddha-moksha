@@ -130,9 +130,9 @@
 
 .detail-frame {
     position: absolute;
-    left: 26.5625%;
+    left: 24.15%;
     top: 24.0741%;
-    width: 45.1562%;
+    width: 50%;
     background: #b0adff;
     border: 0.5208vw solid #fff;
     border-radius: 1.5104vw;
@@ -143,7 +143,7 @@
 
 .detail-swiper {
     width: 100%;
-    aspect-ratio: 847 / 551;
+    aspect-ratio: 5 / 3;
     overflow: hidden;
 }
 
@@ -206,7 +206,7 @@
 
 .detail-back {
     position: absolute;
-    left: 22.8281%;
+    left: 20.6%;
     top: 24.375%;
     width: 2.6906%;
     line-height: 0;
@@ -379,4 +379,19 @@
     from {
         opacity: 0;
     }
+}
+
+/* Captions carry the full text of the content document, so they wrap. */
+.detail-caption-text {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-height: 6.6667vw;
+    padding: 0 3vw;
+    line-height: 2.6042vw;
+    white-space: normal;
+}
+
+.detail-caption-line {
+    display: block;
 }

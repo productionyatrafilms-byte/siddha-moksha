@@ -1,3 +1,20 @@
 .detail-title-single .detail-title-main {
     line-height: 6.7708vw;
 }
+
+/* Long paragraphs: smaller text, box grows upward from the bottom edge. */
+.detail-caption {
+    top: auto;
+    bottom: 0.8%;
+    border-radius: 3vw;
+}
+
+.detail-caption-text {
+    font-size: 1.5625vw;
+    line-height: 2.0833vw;
+}
+
+/* The full topic name is long. */
+.qualities-title {
+    font-size: 2.6042vw;
+}

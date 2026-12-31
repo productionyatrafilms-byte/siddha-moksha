@@ -101,3 +101,19 @@
         transform: translateX(0.6vw);
     }
 }
+
+.mokshchar-caption .has-heading .detail-caption-line:first-child {
+    font-size: 1.875vw;
+    font-weight: 700;
+    line-height: 2.6042vw;
+}
+
+.mokshchar-caption .has-heading {
+    padding: 0.625vw 3vw;
+    font-size: 1.6667vw;
+    line-height: 2.1875vw;
+}
+
+.mokshchar-caption .has-heading .detail-caption-line {
+    text-wrap: balance;
+}

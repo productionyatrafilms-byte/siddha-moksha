@@ -114,3 +114,15 @@
         transform: translateY(0);
     }
 }
+
+.sidha-card-line {
+    white-space: normal;
+    padding: 0 3vw;
+    line-height: 3.2vw;
+}
+
+/* The full topic name needs two lines. */
+.sidha-enter-characteristics {
+    font-size: 1.4583vw;
+    line-height: 4.1146vw;
+}

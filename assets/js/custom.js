@@ -43,3 +43,23 @@ function val(selectedLang) {
         Gujrati.checked = true;
     }
 }
+
+/* Slide videos: only the slide on screen loads and plays. index -1 stops them all. */
+function playSlideVideo(swiperEl, index) {
+    swiperEl.querySelectorAll('.swiper-slide').forEach(function (slide, i) {
+        var video = slide.querySelector('video');
+        if (!video) {
+            return;
+        }
+        if (i === index) {
+            video.preload = 'auto';
+            var playing = video.play();
+            if (playing) {
+                playing.catch(function () {});
+            }
+        } else {
+            video.pause();
+            video.preload = 'none';
+        }
+    });
+}

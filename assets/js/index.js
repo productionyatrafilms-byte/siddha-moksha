@@ -1,3 +1,3 @@
-$('.home-buddha-center').on('click', function () {
+setTimeout(function () {
     $('.stage').removeClass('is-intro');
-});
+}, 700);

@@ -43,6 +43,7 @@ function initDetail(key) {
             navigation: { nextEl: view.find('.detail-next')[0], prevEl: view.find('.detail-prev')[0] },
             on: {
                 slideChange: function (sw) {
+                    playSlideVideo(sw.el, sw.activeIndex);
                     view.find('.detail-caption-text').each(function (i) {
                         $(this).toggleClass('is-active', i === sw.activeIndex).toggleClass('is-past', i < sw.activeIndex);
                     });
@@ -51,6 +52,7 @@ function initDetail(key) {
         });
     }
     detailSwipers[key].update();
+    playSlideVideo(view.find('.detail-swiper')[0], detailSwipers[key].activeIndex);
     return view;
 }
 
@@ -85,6 +87,9 @@ $('.quality-card[data-detail]').on('click', function () {
 });
 
 $('.detail-back').on('click', function () {
+    $('.detail-swiper').each(function () {
+        playSlideVideo(this, -1);
+    });
     $('.stage').removeClass('is-detail');
     $('.view-detail').hide();
     cardsSwiper.update();

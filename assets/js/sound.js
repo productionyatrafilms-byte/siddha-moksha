@@ -105,12 +105,6 @@
             return;
         }
 
-        /* the intro on the home page */
-        if (closest(t, '.home-buddha-center')) {
-            play('transition');
-            return;
-        }
-
         /* menu buttons and corner pills: 1 second of the topic sound, then the page opens */
         if (closest(t, '.enter-btn')) {
             lastAudio = play('topic', 1000);
