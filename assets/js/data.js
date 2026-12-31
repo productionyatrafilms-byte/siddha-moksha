@@ -2,6 +2,11 @@
    Elements use data-t="page.key"; the renderer below fills in the three language spans. */
 var SITE_DATA = {
   common: {
+    watchVideo: {
+      en: "Watch Video",
+      hi: "वीडियो देखें",
+      gj: "વીડિયો જુઓ",
+    },
     siddhaBhagwant: {
       en: "Siddha   Bhagwant",
       hi: "सिद्ध भगवंत",
